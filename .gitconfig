@@ -1,0 +1,6 @@
+[user]
+	name = Luca Jansen
+	email = lucajansen26@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
